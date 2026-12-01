@@ -1,0 +1,14 @@
+{
+  "adsEnabled": false,
+  "adTimeoutMs": 8000,
+  "personalizedAdsDefault": false,
+  "adTags": {
+    "androidtv": null,
+    "firetv": null
+  },
+  "minVersionCode": 0,
+  "latestVersionCode": 1,
+  "updateMessage": null,
+  "updateMessageFr": null,
+  "updateUrl": null
+}
